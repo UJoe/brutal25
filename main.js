@@ -757,7 +757,7 @@ function _load() {
         soundtimo = setTimeout(() => {
           sound[0].pause();
           sound[1].pause();
-        }, 5000);
+        }, 6500);
       }
     }
 

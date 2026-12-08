@@ -502,7 +502,7 @@ window.gevs = [
     num: 18,
     name: "Vesszen a zsarnok!",
     type: "total",
-    cond: "had > 18000+Math.floor(Math.random()*4500) & joy < 75",
+    cond: "had > 20000+Math.floor(Math.random()*5000) & joy < 75",
     trophy: false,
     end: true,
     desc: "Hiába győzted le Bitang Botondot, ha magad is olyan zsarnokká váltál mint ő! A népnek elege lesz a túlzott rendőri zaklatásokból. A lázadók egy ügyes csoportja csapdába csal téged és végez veled.",
